@@ -4,7 +4,7 @@ import Navbar from "./components/Navbar";
 import Login from "./pages/Login";
 import Register from "./pages/Register";
 import Dashboard from "./pages/Dashboard";
-import BookDoctor from "./pages/bookdoctor";
+import BookDoctor from "./pages/BookDoctor";
 import Appointments from "./pages/Appointments";
 
 function App() {
