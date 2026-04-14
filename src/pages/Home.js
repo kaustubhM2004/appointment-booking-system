@@ -4,9 +4,10 @@ function Home() {
   return (
     <div>
 
-      {/* HERO */}
+      {/* HERO SECTION */}
       <div className="hero-section d-flex align-items-center">
-        <div className="container d-flex align-items-center justify-content-between">
+
+        <div className="container">
 
           <div className="hero-text">
             <h1>
@@ -29,14 +30,11 @@ function Home() {
             </div>
           </div>
 
-          <div className="hero-img-wrapper">
-            <img src="/img/team-1.jpg" alt="doctor" className="hero-img" />
-          </div>
-
         </div>
+
       </div>
 
-      {/* ABOUT */}
+      {/* ABOUT SECTION */}
       <div className="about-section container mt-5 d-flex align-items-center justify-content-between">
 
         <img src="/img/blog-1.jpg" className="about-img" alt="about" />
